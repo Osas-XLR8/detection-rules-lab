@@ -1,0 +1,3 @@
+﻿{"Time":"2026-02-03T03:14:10Z","Host":"DESKTOP-1","User":"osas","ParentImage":"explorer.exe","Image":"powershell.exe","CommandLine":"powershell -enc aQBlAHgA"}
+{"Time":"2026-02-03T03:14:15Z","Host":"DESKTOP-1","User":"osas","ParentImage":"explorer.exe","Image":"notepad.exe","CommandLine":"notepad C:\\temp\\notes.txt"}
+{"Time":"2026-02-03T03:14:20Z","Host":"DESKTOP-1","User":"osas","ParentImage":"cmd.exe","Image":"powershell.exe","CommandLine":"powershell -NoP -W Hidden -EncodedCommand ZQB2AGkAbAA="}
