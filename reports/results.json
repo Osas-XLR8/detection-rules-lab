@@ -1,1 +1,15 @@
-﻿[]
+﻿[
+  {
+    "rule_id": "DRL-002",
+    "title": "Credential Dumping via LOLBin rundll32 + comsvcs.dll",
+    "level": "high",
+    "event": {
+      "Time": "2026-02-03T03:20:10Z",
+      "Host": "DESKTOP-1",
+      "User": "SYSTEM",
+      "ParentImage": "cmd.exe",
+      "Image": "rundll32.exe",
+      "CommandLine": "rundll32.exe C:\\Windows\\System32\\comsvcs.dll, MiniDump 1234 C:\\temp\\lsass.dmp full"
+    }
+  }
+]
