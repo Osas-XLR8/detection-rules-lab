@@ -19,12 +19,12 @@ class Hit:
 
 
 def load_rule(path: Path) -> Dict[str, Any]:
-    return yaml.safe_load(path.read_text(encoding="utf-8", errors="ignore"))
+    return yaml.safe_load(path.read_text(encoding="utf-8-sig", errors="ignore"))
 
 
 def load_jsonl(path: Path) -> List[Dict[str, Any]]:
     events = []
-    for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+    for line in path.read_text(encoding="utf-8-sig", errors="ignore").splitlines():
         line = line.strip()
         if not line:
             continue
@@ -99,7 +99,7 @@ def main() -> int:
     out_json = outdir / "results.json"
     out_json.write_text(
         json.dumps([h.__dict__ for h in hits], indent=2),
-        encoding="utf-8",
+        encoding="utf-8-sig",
     )
 
     print(f"[OK] Rule: {rule.get('id')} - {rule.get('title')}")
@@ -117,3 +117,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
